@@ -1,0 +1,131 @@
+womens_health:
+  reproductive_health:
+    - "reproductive health women"
+    - "gynecology clinical research"
+    - "fertility treatment outcomes"
+    - "contraception methods"
+    - "IVF success rates"
+    - "reproductive endocrinology"
+    - "ovulation disorders"
+    - "menstrual cycle disorders"
+  
+  conditions:
+    - "endometriosis diagnosis treatment"
+    - "polycystic ovary syndrome PCOS"
+    - "uterine fibroids management"
+    - "pelvic inflammatory disease"
+    - "cervical cancer screening"
+    - "ovarian cancer treatment"
+    - "breast cancer women"
+    - "vulvodynia chronic pain"
+    - "adenomyosis treatment"
+    - "ovarian cysts management"
+    - "cervical dysplasia"
+    - "vaginitis bacterial"
+  
+  pregnancy:
+    - "pregnancy complications management"
+    - "maternal health outcomes"
+    - "prenatal care guidelines"
+    - "postpartum depression treatment"
+    - "gestational diabetes"
+    - "preeclampsia prevention"
+    - "cesarean section outcomes"
+    - "ectopic pregnancy"
+    - "miscarriage prevention"
+    - "high risk pregnancy"
+    - "prenatal screening"
+    - "fetal development"
+  
+  hormonal:
+    - "menopause hormone therapy"
+    - "perimenopause symptoms"
+    - "hormone replacement therapy HRT"
+    - "thyroid disorders women"
+    - "PMDD treatment"
+    - "premenstrual syndrome PMS"
+    - "hormonal imbalance women"
+    - "estrogen therapy"
+    - "progesterone deficiency"
+  
+  other:
+    - "osteoporosis women prevention"
+    - "cardiovascular disease women"
+    - "autoimmune diseases women"
+    - "pelvic floor disorders"
+    - "urinary incontinence women"
+    - "sexual dysfunction women"
+    - "chronic pelvic pain"
+    - "interstitial cystitis"
+
+mental_health:
+  mood_disorders:
+    - "major depressive disorder treatment"
+    - "depression clinical trials"
+    - "bipolar disorder management"
+    - "seasonal affective disorder"
+    - "treatment resistant depression"
+    - "dysthymia persistent depressive disorder"
+    - "postpartum depression"
+    - "depression psychotherapy"
+    - "antidepressant efficacy"
+  
+  anxiety_disorders:
+    - "generalized anxiety disorder GAD"
+    - "panic disorder treatment"
+    - "social anxiety disorder"
+    - "obsessive compulsive disorder OCD"
+    - "phobia treatment"
+    - "agoraphobia therapy"
+    - "separation anxiety disorder"
+    - "anxiety cognitive behavioral therapy"
+  
+  trauma:
+    - "post traumatic stress disorder PTSD"
+    - "trauma informed therapy"
+    - "complex PTSD treatment"
+    - "childhood trauma recovery"
+    - "acute stress disorder"
+    - "trauma exposure therapy"
+    - "EMDR therapy PTSD"
+  
+  psychotic:
+    - "schizophrenia treatment outcomes"
+    - "psychotic disorders management"
+    - "antipsychotic medications"
+    - "first episode psychosis"
+    - "schizoaffective disorder"
+    - "delusional disorder"
+    - "psychosis early intervention"
+  
+  therapy:
+    - "cognitive behavioral therapy CBT efficacy"
+    - "dialectical behavior therapy DBT"
+    - "psychodynamic therapy outcomes"
+    - "mindfulness based therapy"
+    - "acceptance commitment therapy ACT"
+    - "interpersonal therapy IPT"
+    - "exposure therapy anxiety"
+    - "group therapy effectiveness"
+  
+  pharmacology:
+    - "antidepressants efficacy meta-analysis"
+    - "SSRI treatment outcomes"
+    - "anxiolytic medications"
+    - "mood stabilizers bipolar"
+    - "benzodiazepines anxiety"
+    - "atypical antipsychotics"
+    - "medication adherence mental health"
+  
+  other:
+    - "eating disorders treatment"
+    - "anorexia nervosa recovery"
+    - "bulimia nervosa treatment"
+    - "binge eating disorder"
+    - "ADHD adults treatment"
+    - "autism spectrum disorder adults"
+    - "substance use disorder treatment"
+    - "suicide prevention strategies"
+    - "self harm intervention"
+    - "personality disorders treatment"
+    - "borderline personality disorder DBT"
