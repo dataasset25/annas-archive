@@ -1,4 +1,4 @@
-# Anna's Archive Direct PDF URL Extraction
+# Anna's Archive PDF URL Extraction
 
 This workflow extracts **direct PDF download URLs** from [Anna's Archive](https://annas-archive.org) search results. Anna's Archive provides intermediate "slow download" pages; these scripts visit those pages (and Sci-Hub when needed) to obtain the actual direct PDF URLs.
 
@@ -111,3 +111,4 @@ python scripts/enrich_metadata_slow_urls.py --domain womens-health --fast --visi
 - **Sci-Hub fallback**: For items without Slow Partner links, the workflow tries Sci-Hub (DOI-based).
 - **Progress**: Results are saved every 50 items during extraction.
 - **Rate limiting**: Brief delays are used between requests to reduce blocking.
+
